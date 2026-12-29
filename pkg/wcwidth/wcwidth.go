@@ -86,6 +86,7 @@ func OfRune(r rune) int {
 
 	if r >= 0x1100 &&
 		(r <= 0x115f || /* Hangul Jamo init. consonants */
+			r == 0x231a || r == 0x231b || /* Watch and hourglass */
 			r == 0x2329 || r == 0x232a ||
 			(r >= 0x2e80 && r <= 0xa4cf &&
 				r != 0x303f) || /* CJK ... Yi */
