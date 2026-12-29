@@ -15,6 +15,10 @@ func TestOf(t *testing.T) {
 		Args("Ω").Rets(1),
 		Args("好").Rets(2),
 		Args("か").Rets(2),
+		Args("\u2319").Rets(1),
+		Args("⌚").Rets(2),
+		Args("⌛").Rets(2),
+		Args("\u231c").Rets(1),
 
 		Args("abc").Rets(3),
 		Args("你好").Rets(4),
@@ -56,6 +60,7 @@ func TestTrim(t *testing.T) {
 		Args("abc", 3).Rets("abc"),
 		Args("abc", 4).Rets("abc"),
 
+		Args("⌛!", 2).Rets("⌛"),
 		Args("你好", 1).Rets(""),
 		Args("你好", 2).Rets("你"),
 		Args("你好", 3).Rets("你"),
